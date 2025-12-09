@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Main Page</title>
+<style>
+/* Body with ocean background */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+    color: white;
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Overlay for contrast */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 50, 0.35);
+    z-index: 0;
+}
+
+/* Page title */
+h1 {
+    margin-top: 50px;
+    font-size: 3rem;
+    text-align: center;
+    text-shadow: 0 0 15px #00d9ff, 0 0 25px #0099ff;
+    position: relative;
+    z-index: 2;
+}
+
+/* Links container */
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Glowing link buttons */
+.nav-links a {
+    display: inline-block;
+    padding: 14px 40px;
+    border-radius: 30px;
+    background: rgba(0,200,255,0.5);
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    box-shadow: 0 0 20px #00e7ff, 0 0 40px #00bfff;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    text-align: center;
+}
+.nav-links a:hover {
+    background: rgba(0,200,255,0.9);
+    transform: scale(1.08);
+    box-shadow: 0 0 35px #00e7ff, 0 0 70px #00bfff;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+    h1 { font-size: 2.2rem; }
+    .nav-links a { font-size: 18px; padding: 12px 28px; }
+}
+</style>
+</head>
+<body>
+
+<h1>🌊 Anna's Web pages🌊</h1>
+
+<div class="nav-links">
+    <a href="autobiography.html" target="_blank"> My Autobiography </a>
+    <a href="My song.html"> My Favourite Song</a>
+    <a href="my gallery.html"> My Gallery </a>
+    <a href="my video.html"> My Video </a>
+</div>
+
+</body>
+</html>
